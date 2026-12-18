@@ -1,0 +1,10 @@
+{
+  "name": "@dara-nexus/backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dara Nexus backend service",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  }
+}
